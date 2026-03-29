@@ -1,0 +1,62 @@
+{
+    "kush": {
+        "chat_20260328124717": {
+            "messages": [
+                {
+                    "role": "user",
+                    "content": "i have knee pain headache and fatigue"
+                },
+                {
+                    "role": "assistant",
+                    "content": "I'm so sorry to hear that you're experiencing these symptoms. It can be really tough to deal with knee pain, headaches, and fatigue all at once. I'm here to help you try to understand what might be going on.\n\nBased on what you've told me, our system has made a prediction that there's a 4.7% chance that you might be experiencing symptoms related to a brain hemorrhage, which can sometimes cause paralysis. I want to emphasize that this is just a possibility, and not a definitive diagnosis. It's always best to consult with a doctor to get a proper evaluation and care.\n\nIf you're experiencing any severe symptoms or concerns, please seek medical attention right away. In the meantime, it's a good idea to get plenty of rest, stay hydrated, and try to manage your symptoms as best you can. If you're able, consider scheduling an appointment with your doctor to discuss your symptoms and get a professional diagnosis. They can help you determine the best course of action and provide you with the care you need."
+                },
+                {
+                    "role": "user",
+                    "content": "\ni have knee pain headache and fatigue"
+                },
+                {
+                    "role": "assistant",
+                    "content": "I've taken note of your symptoms: knee pain, headache, and fatigue. As we discussed earlier, our system has made a prediction that there's a 4.7% chance that you might be experiencing symptoms related to a brain hemorrhage, which can sometimes cause paralysis.\n\nTo better understand your condition, I'd like to ask a few more questions. Do you also have a fever, or have you experienced any numbness or tingling sensations in your body? Additionally, have you recently suffered any head injuries or experienced any severe headaches that are unlike your usual headaches?\n\nPlease seek medical attention if you're experiencing any severe symptoms or concerns. In the meantime, try to get plenty of rest, stay hydrated, and manage your symptoms as best you can. If you're able, consider scheduling an appointment with your doctor to discuss your symptoms and get a professional diagnosis."
+                }
+            ],
+            "tracked_symptoms": [
+                "headache",
+                "knee_pain",
+                "fatigue"
+            ]
+        },
+        "chat_20260328125140": {
+            "messages": [
+                {
+                    "role": "user",
+                    "content": "i am feeling cheat pain runny nose and headache"
+                },
+                {
+                    "role": "assistant",
+                    "content": "\n<div class=\"prediction-banner\">\n    <strong>\ud83e\udde0 ML Prediction Triggered:</strong><br/>\n    Suspected Match: <b>Hypertension </b> <br/>\n    Confidence: <b>8.15%</b>\n</div>\n\nI'm so sorry to hear that you're experiencing these symptoms. It can be really uncomfortable and worrisome. Based on what you've shared, I want to assure you that I'm here to help. You've mentioned chest pain, runny nose, and headache, which can be related to various conditions.\n\nOur system has made a prediction, suggesting that you might be experiencing symptoms related to Hypertension, although the confidence score is around 8.15%, which means it's not a definitive diagnosis. Hypertension, also known as high blood pressure, is a condition where the force of blood against the artery walls is too high. It's essential to note that this is just a prediction, and only a medical professional can provide a accurate diagnosis.\n\nI recommend that you take it easy, stay hydrated, and consider consulting a doctor as soon as possible. They will be able to assess your symptoms, perform any necessary tests, and provide a proper diagnosis and treatment plan. In the meantime, try to get plenty of rest and drink plenty of water. If your symptoms worsen or you experience any severe discomfort, please seek medical attention immediately."
+                },
+                {
+                    "role": "user",
+                    "content": "can you give me a diet plan?"
+                },
+                {
+                    "role": "assistant",
+                    "content": "\n<div class=\"prediction-banner\">\n    <strong>\ud83e\udde0 ML Prediction Triggered:</strong><br/>\n    Suspected Match: <b>Hypertension </b> <br/>\n    Confidence: <b>8.15%</b>\n</div>\n\nI'd be happy to provide you with some general dietary advice. Since our system has suggested a possible link to Hypertension, I'll offer some tips that may help. A healthy diet for managing blood pressure often includes foods that are low in sodium, rich in potassium, and high in fiber.\n\nConsider incorporating foods like leafy greens, fruits, whole grains, and lean proteins into your meals. It's also a good idea to limit your intake of processed and sugary foods. However, please note that this is not a personalized diet plan, and it's essential to consult a doctor or a registered dietitian for a tailored plan that suits your specific needs.\n\nWould you like me to suggest some specific foods or meals that might be helpful? Or would you like to know more about how to manage your symptoms while waiting to see a doctor?"
+                },
+                {
+                    "role": "user",
+                    "content": "how much hrs i should sleep"
+                },
+                {
+                    "role": "assistant",
+                    "content": "Most adults need 7-9 hours of sleep per night to help their bodies and minds function properly. Getting enough sleep can help regulate blood pressure, reduce stress, and improve overall health. \n\nConsidering your symptoms, I would recommend aiming for 8 hours of sleep each night to help your body recover. Establishing a consistent sleep schedule and creating a relaxing bedtime routine can also help improve the quality of your sleep.\n\nDoes your sleep pattern tend to be irregular, or have you been experiencing any difficulty sleeping lately?"
+                }
+            ],
+            "tracked_symptoms": [
+                "headache",
+                "chest_pain",
+                "runny_nose"
+            ]
+        }
+    }
+}
